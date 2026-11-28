@@ -214,7 +214,7 @@ mod tests {
     #[test]
     fn flatten_produces_fedramp_ids_including_applicability() {
         let (leaves, drift) = flatten(&doc());
-        assert!(drift.is_empty());
+        assert!(drift.is_empty(), "expected empty, got {drift:?}");
         assert!(leaves.contains_key("FRD/all/FRD-ACV"));
         assert!(leaves.contains_key("FRR/VDR/all/FRP/VDR-FRP-ONE"));
         assert!(leaves.contains_key("FRR/VDR/rev5/TFR/VDR-TFR-ONE"));
