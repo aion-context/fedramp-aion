@@ -216,7 +216,11 @@ mod tests {
         let delta = diff(&base(), &after);
         assert_eq!(delta.severity, Severity::Routine);
         assert_eq!(delta.modified.len(), 1);
-        assert!(delta.highlights.is_empty());
+        assert!(
+            delta.highlights.is_empty(),
+            "expected empty, got {:?}",
+            delta.highlights
+        );
     }
 
     #[test]
@@ -249,7 +253,11 @@ mod tests {
             .push(json!({"id": "AG", "agency_id": 2}));
         let delta = diff(&base(), &after);
         assert_eq!(delta.counts.get("ReuseMapping.rows_added"), Some(&1));
-        assert!(delta.added.is_empty());
+        assert!(
+            delta.added.is_empty(),
+            "expected empty, got {:?}",
+            delta.added
+        );
         assert_eq!(delta.severity, Severity::Routine);
     }
 

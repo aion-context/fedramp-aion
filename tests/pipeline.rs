@@ -503,7 +503,10 @@ fn a_nonconformant_package_reports_findings_by_pointer() {
     )
     .unwrap();
     assert!(!report.valid);
-    assert!(!report.findings.is_empty());
+    assert!(
+        !report.findings.is_empty(),
+        "expected findings for an empty package, got none"
+    );
     assert!(report.findings[0].message.contains("incident_id"));
 }
 
