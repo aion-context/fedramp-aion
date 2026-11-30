@@ -42,15 +42,15 @@
   "schemas": {
     "repo": "FedRAMP/schemas",
     "path": "*.json",
-    "commit": "8fe79fa5bb1b3ac6d5d5f636f4032cc5c56ea59c",
-    "committed_at": "2026-10-27T18:35:58Z",
-    "raw_sha256": "a750b1cee4ac6492b65640905e899671f983f36e59adbf1fb40a8f11fffe2bd9",
-    "bytes": 63814,
+    "commit": "c233f2ac7403b6ae88ac1b33c9795859b0c1bd73",
+    "committed_at": "2026-11-30T16:45:57Z",
+    "raw_sha256": "7b593f846764ac9d19731d14844784469c11f24794a0c5007c40bf2c8f79c990",
+    "bytes": 65559,
     "files": {
       "fedramp-accepted-vulnerability-info-schema-2026-06-24.json": "2b0b758205b7cae4695a758a6a1b0a98d128972913aad2afdb9bc2e2207192d0",
       "fedramp-advisor-information-schema-2026-06-24.json": "fd81993cbd991bc49c53192c6a0f12ea710e1f05920d89a3c62de2c0b40c8c89",
       "fedramp-assessor-information-schema-2026-06-24.json": "cdca297032031a034294129245ecc0366cb38cb81f04e4254254c8dc8dfafafe",
-      "fedramp-certification-package-overview-schema-2026-06-24.json": "37e796345509c3528fc369233d986a0e7a31fcbcc9187229729b8ba05fe32f12",
+      "fedramp-certification-package-overview-schema-2026-06-24.json": "636f2a4d88c2afd2b39580b6c59d452fd79238fa4aba9d00ae56405e0d8475c4",
       "fedramp-common-definitions-schema-2026-06-24.json": "b12a8d8bc2b7443c24114f4639ed49c9d3348c50b96519539a39cf3f76062c54",
       "fedramp-historical-ver-activity-schema-2026-06-24.json": "dbbddb51ee25bfe9568c1dcfe1047ea206539dc91dad1fd2658f1a5accf2a6fb",
       "fedramp-incident-report-schema-2026-06-24.json": "d11a78cba248c1fd32005fe369d09f495bfd101218056924239b6d9ac2c9bc40",
@@ -59,7 +59,7 @@
       "fedramp-significant-change-notifications-schema-2026-06-24.json": "fa8b6ad150b752320a08641b962a9d4ed1162c8fe31bd5835fccc12243faee37",
       "fedramp-vulnerability-detail-report-schema-2026-06-24.json": "5e9499e8cb9d0367c888ce41040175270fc9f007ae4f61d0ced34cca81cfe497"
     },
-    "content_sha256": "a750b1cee4ac6492b65640905e899671f983f36e59adbf1fb40a8f11fffe2bd9",
-    "substance_sha256": "a750b1cee4ac6492b65640905e899671f983f36e59adbf1fb40a8f11fffe2bd9"
+    "content_sha256": "7b593f846764ac9d19731d14844784469c11f24794a0c5007c40bf2c8f79c990",
+    "substance_sha256": "7b593f846764ac9d19731d14844784469c11f24794a0c5007c40bf2c8f79c990"
   }
 }
